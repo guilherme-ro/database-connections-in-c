@@ -61,7 +61,7 @@ Use o `gcc` para compilar, garantindo que as bibliotecas e flags necessárias se
 
 | Ação | Comando |
 | :--- | :--- |
-| **Compilar** | `gcc -o postgres_example postgresql_connection.c -lpq` |
+| **Compilar** | `gcc -o postgres_example postgresql_connection.c -lpq` ou `gcc -o postgres_example postgresql.c -I/usr/include/postgresql -lpq` |
 | **Executar** | `./postgres_example` |
 
 ### 4. MongoDB
